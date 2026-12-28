@@ -64,5 +64,5 @@ if st.button("Chart erklären"):
             f"EMA50: {float(ema50.iloc[-1]):.2f}, EMA200: {float(ema200.iloc[-1]):.2f}, "
             f"RSI14: {float(rsi.iloc[-1]):.1f}. Keine Anlageberatung."
         )
-        res = client.models.generate_content(model="gemini-2.5-flash", contents=prompt)
+        res = client.models.generate_content(model="gemini-3.5-flash-lite", contents=prompt)
         st.write(res.text)
